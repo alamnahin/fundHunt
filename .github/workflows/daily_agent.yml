@@ -1,0 +1,32 @@
+name: Daily Job Hunter Agent
+
+on:
+    schedule:
+        # Runs at 08:00 UTC every day
+        - cron: "0 8 * * *"
+    workflow_dispatch: # Allows you to manually click "Run" to test it
+
+jobs:
+    run-agent:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: Checkout code
+              uses: actions/checkout@v3
+
+            - name: Set up Python
+              uses: actions/setup-python@v4
+              with:
+                  python-version: "3.9"
+
+            - name: Install dependencies
+              run: |
+                  pip install requests google-generativeai tavily-python
+
+            - name: Run Agent
+              env:
+                  TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+                  GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+                  TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+                  TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+              run: python agent.py

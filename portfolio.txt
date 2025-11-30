@@ -1,0 +1,24 @@
+--- CANDIDATE PROFILE ---
+Name: Md. Nahin Alam
+Degree: B.Sc. in Computer Science & Engineering (CSE)
+Current Status: Graduate
+
+--- RESEARCH INTERESTS ---
+(Copy-paste these from your website/CV. Be specific!)
+- Example: Machine Learning applied to Healthcare
+- Example: Natural Language Processing (NLP)
+- Example: Computer Vision
+
+--- TECHNICAL SKILLS ---
+Languages: Python, C++, Java, JavaScript
+Frameworks: PyTorch, TensorFlow, React, Django
+Tools: Git, Docker, AWS
+
+--- KEY PROJECTS ---
+(Summarize your top 2 projects here)
+1. Project Name: [Description of what you built and the tech stack used]
+2. Project Name: [Description]
+
+--- PREFERENCES ---
+Looking for: Fully funded Masters, Fully funded PhD, Research Assistantship, or Masters with Stipend.
+Locations: UK, Europe, USA, Canada, Australia.
